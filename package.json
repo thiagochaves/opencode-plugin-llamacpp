@@ -1,5 +1,5 @@
 {
-  "name": "oc-llama-plugin",
+  "name": "opencode-plugin-llamacpp",
   "version": "0.1.0",
   "description": "OpenCode plugin to configure llama.cpp (llama-server) as a provider with automatic model discovery",
   "type": "module",
@@ -29,6 +29,14 @@
     "local-ai"
   ],
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/thiagochaves/opencode-plugin-llamacpp.git"
+  },
+  "homepage": "https://github.com/thiagochaves/opencode-plugin-llamacpp#readme",
+  "bugs": {
+    "url": "https://github.com/thiagochaves/opencode-plugin-llamacpp/issues"
+  },
   "peerDependencies": {
     "@opencode/plugin": ">=2.0.0"
   },

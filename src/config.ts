@@ -1,6 +1,6 @@
 import type { PluginOptions, Provider } from "@opencode/plugin";
 
-export const PLUGIN_ID = "oc-llama-plugin";
+export const PLUGIN_ID = "opencode-plugin-llamacpp";
 export const DEFAULT_SERVER_URL = "http://127.0.0.1:9931";
 export const DEFAULT_PROVIDER_ID = "llama.cpp";
 export const DEFAULT_PROVIDER_NAME = "llama.cpp";

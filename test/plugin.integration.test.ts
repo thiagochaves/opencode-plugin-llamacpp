@@ -138,7 +138,7 @@ function createMockContext(opts?: {
 describe("LlamaCppPlugin OpenCode v2 integration", () => {
   it("exports a valid OpenCode v2 default definition with id and setup", () => {
     assert.equal(typeof defaultPlugin, "object");
-    assert.equal(defaultPlugin.id, "oc-llama-plugin");
+    assert.equal(defaultPlugin.id, "opencode-plugin-llamacpp");
     assert.equal(typeof defaultPlugin.setup, "function");
   });
 

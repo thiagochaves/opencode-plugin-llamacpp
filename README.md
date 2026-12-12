@@ -1,4 +1,4 @@
-# oc-llama-plugin
+# opencode-plugin-llamacpp
 
 OpenCode v2 plugin that configures `llama.cpp` (`llama-server`) as a provider and automatically discovers its available models at startup.
 
@@ -27,7 +27,7 @@ Then register it in `~/.config/opencode/opencode.json` (or your project's `openc
 {
   "$schema": "https://opencode.ai/config.json",
   "plugins": [
-    "~/dev/oc-llama-plugin"
+    "/path/to/opencode-plugin-llamacpp"
   ]
 }
 ```
@@ -38,7 +38,7 @@ Then register it in `~/.config/opencode/opencode.json` (or your project's `openc
 {
   "$schema": "https://opencode.ai/config.json",
   "plugins": [
-    "oc-llama-plugin"
+    "opencode-plugin-llamacpp"
   ]
 }
 ```
@@ -61,7 +61,7 @@ Configuration is resolved in the following order (highest precedence first):
 {
   "$schema": "https://opencode.ai/config.json",
   "plugins": [
-    "~/dev/oc-llama-plugin"
+    "/path/to/opencode-plugin-llamacpp"
   ],
   "providers": {
     "llama.cpp": {
